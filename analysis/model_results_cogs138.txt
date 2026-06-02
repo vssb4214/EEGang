@@ -1,0 +1,8 @@
+Model performance (5-fold StratifiedGroupKFold, grouped by participant)
+Trials with EEG features: 308 (8 participants)
+----------------------------------------------------------------
+LogisticRegression: balanced_acc=0.473, F1=0.492, ROC-AUC=0.453
+LDA:                balanced_acc=0.470, F1=0.488, ROC-AUC=0.454
+DummyClassifier:    balanced_acc=0.540, F1=0.562, ROC-AUC=0.540
+
+Interpretation: Models performed at or below the dummy baseline (balanced accuracy ~0.5). Early band-power features did not generalize across participants for fast vs. slow labels.
